@@ -1,7 +1,17 @@
 # TCPLightingWebInterface - Can be used with IFTTT!
 Creating a local web interface to work with the 'Connected by TCP' bulbs.
 
-Let me place this note at the top of the readme. Using this project in conjunction with IFTTT, webhooks and say a Google Home will allow you to control your lights again using voice commands. I will document the procedure step by step.
+# 2027 Update
+- Injecting this at the top of the Readme. I'm not Dead!
+- I know, no changes or updates really in 9 years, might as well have called this project dead, however...
+- I'm leaving this project more or less as is, but have two other projects to have a look at:
+- 1) https://github.com/bren1818/TCPLighting-OrigWeb-Revamp (The "original web UI" ported and made to work from the original firmware.
+  2) https://github.com/bren1818/TCPLighting2027 (This project + some enhancements, bug fixes and upgrades)
+- The two projects above have been started/restarted, worked on and abandoned a few times over the years, but I finally dumped the files into a new repos and am putting them out there. #1 is essentially the original web ui which shipped with the bridge, extracted, and then backend mapped to an augmented PHP API based on this project. #2 is this project, but I added some MQTT integrations with the help of OpenCode. I also fixed a few bugs, and ported some missing functionality to the web UI.
+# So why are the projects separate?
+- Some people feel strongly opposed to vibe coding. I understand that. This project is vanilla human coding. The TCPLighting-OrigWeb-Revamp is more vibe code than human code (albeit with a human in the loop and careful instructions & oversight). TCPLighting2027 is still majority my original human code, but I used OpenCode to create most of the MQTT integration which connects to the updated API functions (For use with Home Assistant --> https://github.com/hobbyquaker/mqtt2matter (MQTT2matter) --> Alexa integration). There is also a bit of cross pollination of the two projects. Open Code made it far faster to assess/extract some of the bridge commands. The TCPLighting2027 enhancements I'd started and restarted many times, but always got caught up with other things, so now I'm putting it out there.
+
+Let me place this note at the top of the readme. Using this project in conjunction with IFTTT, webhooks and say a Google Home will allow you to control your lights again using voice commands. I will document the procedure step by step. 
 
 See the fleshed out Wiki: https://github.com/bren1818/TCPLightingWebInterface/wiki
 
